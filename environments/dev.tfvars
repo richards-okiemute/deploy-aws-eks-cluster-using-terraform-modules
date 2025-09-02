@@ -1,0 +1,12 @@
+region = "us-west-2"
+cluster_name = "richards-eks-cluster-dev"
+cluster_version = "1.33"
+availability_zones = ["us-west-2a", "us-west-2b"]
+vpc_cidr_block = "10.0.0.0/16"
+public_subnet_cidr_blocks = ["10.0.1.0/24", "10.0.2.0/24"]
+private_subnet_cidr_blocks = ["10.0.3.0/24", "10.0.4.0/24"]
+desired_capacity = 1
+max_size = 1
+min_size = 1
+instance_types = ["t3.small"]
+capacity_type = "ON_DEMAND"
