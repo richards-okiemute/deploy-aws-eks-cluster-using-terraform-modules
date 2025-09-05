@@ -59,6 +59,10 @@ This project automates the deployment of an Amazon EKS (Elastic Kubernetes Servi
 
 2. **Select Environment and Apply:**
    ```bash
+    # run deployment plan
+    terraform plan -var-file="environments/dev.tfvars"
+   
+   # terraform apply
    terraform apply -var-file="environments/dev.tfvars"
    # or for uat/prod:
    terraform apply -var-file="environments/uat.tfvars"
