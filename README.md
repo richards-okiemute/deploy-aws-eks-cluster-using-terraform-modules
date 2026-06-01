@@ -93,7 +93,7 @@ This project automates the deployment of an Amazon EKS (Elastic Kubernetes Servi
 ## Testing
 
 - **.tftest.hcl files** (`test-eks.tftest.hcl`, `test-vpc.tftest.hcl`)
-  - Contain automated tests for each module using [Terraform Test](https://developer.hashicorp.com/terraform/tutorials/testing/terraform-test).
+  - Contain automated tests for each module using Terraform test.
   - Validate resource attributes, naming conventions, and supported values before deployment.
   - Run tests with:
     ```bash
